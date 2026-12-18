@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local machine config (never commit)
+local.properties
+
+# macOS
+.DS_Store
+
+# Keystores and secrets
+*.jks
+*.keystore
+.env
